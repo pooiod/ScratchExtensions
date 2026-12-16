@@ -450,10 +450,10 @@
         "title": "Hand Positions",
         "image": "/ext/[id]/cover.svg",
         "description": "Hand tracking in scratch",
-        "subtext": "Known to crash when camera is enabled more than once",
+        "subtext": "E",
         "created": "Feb 11, 2025",
         "icon": "[icons]/warn.png",
-        "iconText": "Has a memmory leak",
+        "iconText": "Known to crash when camera is enabled more than once",
         "unsandboxed": true,
         "builds": {
             "main": {
@@ -578,8 +578,8 @@
         "description": "Run your own local text AI right in scratch.",
         "subtext": "Requires a powerful computer",
         "created": "9/21/2026",
-        "icon": "[icons]/new.svg",
-        "iconText": "new extension, report bugs",
+        "icon": "[icons]/UnoficialAPI.svg",
+        "iconText": "Downloads ai models from third party sources",
         "unsandboxed": true,
         "builds": {
             "main": {
@@ -718,7 +718,7 @@
             "loader",
             "compatibility"
         ],
-        "hidden": false
+        "hidden": true
     },
     {
         "id": "ListsPlus",
